@@ -35,7 +35,7 @@ Materiais associados ao projeto:
 - Artigo científico oficial do SIPIC-RP (PDF);
 - Apresentação do projeto (PDF).
 
-> Os documentos PDF serão incorporados à pasta `docs/` em uma etapa de publicação dos arquivos binários.
+**Nota:** os três documentos PDF ainda não foram publicados neste repositório.
 
 ## Orientação
 
